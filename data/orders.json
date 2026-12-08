@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ORD-00001",
+    "customerId": 1,
+    "orderDate": "1405/03/15",
+    "totalAmount": 150000,
+    "items": [
+      {
+        "productId": 0,
+        "productCode": 1,
+        "productName": "قلم مشکی",
+        "quantity": 3,
+        "unitPrice": 5000,
+        "totalPrice": 15000
+      },
+      {
+        "productId": 0,
+        "productCode": 3,
+        "productName": "دفتر 100 برگ",
+        "quantity": 2,
+        "unitPrice": 15000,
+        "totalPrice": 30000
+      }
+    ]
+  }
+]
